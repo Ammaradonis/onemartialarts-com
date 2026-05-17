@@ -1,0 +1,77 @@
+{
+  "page": {
+    "url": "https://onemartialarts.com/wp-json/wp/v2/pages/1200",
+    "title": "",
+    "meta_description": "",
+    "canonical": "",
+    "crawl_timestamp": "2026-05-08T20:54:52.891Z",
+    "redirect_chain": [],
+    "status_code": 200,
+    "content_type": "application/json"
+  },
+  "frameworks": {
+    "detected": [],
+    "versions": {}
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://onemartialarts.com/wp-json/wp/v2/pages/1200",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778273692911,
+          "endTime": 1778273693999,
+          "duration": 1088
+        }
+      }
+    ],
+    "third_party_domains": [
+      "onemartialarts.com"
+    ],
+    "aggregates": {
+      "total_requests": 1,
+      "by_type": {
+        "document": 1
+      },
+      "failed": 0,
+      "avg_response_time": 1088
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 7,
+    "max_depth": 3,
+    "script_counts": {
+      "inline": 0,
+      "external": 0,
+      "async": 0,
+      "defer": 0,
+      "blocking": 0
+    },
+    "blocking_resources": []
+  },
+  "content": {
+    "visible_text": "{\"id\":1200,\"date\":\"2021-07-07T17:20:27\",\"date_gmt\":\"2021-07-07T17:20:27\",\"guid\":{\"rendered\":\"https:\\/\\/onemartialarts.com\\/?page_id=1200\"},\"modified\":\"2022-01-07T15:44:21\",\"modified_gmt\":\"2022-01-07T15:44:21\",\"slug\":\"select-member-portal\",\"status\":\"publish\",\"type\":\"page\",\"link\":\"https:\\/\\/onemartialarts.com\\/select-member-portal\\/\",\"title\":{\"rendered\":\"Members\"},\"content\":{\"rendered\":\"\\n<div id=\\\"block_60e5e279ddaa5\\\" class=\\\"module block_60e5e279ddaa5 content-columns all dark-font -font -font  p-t-large p-b-large \\\" style=\\\"background:;\\\">\\n    <style>\\n        .indiv-column svg path {\\n                            fill: ;\\n                    }\\n        .block_60e5e279ddaa5 .banner-bg-gradient {\\n            background: linear-gradient(180deg,  0%,  100%);\\n            position: absolute;\\n            top: 0px;\\n            right: 0px;\\n            bottom: 0px;\\n            left: 0px;\\n        }\\n    <\\/style>\\n    <div class=\\\"banner-bg-gradient\\\"><\\/div>\\n    <div class=\\\"container font-center\\\">    \\n                    <div class=\\\"module-header\\\" data-aos=\\\"fade-down\\\">\\n                <div class=\\\"content-sub-header\\\"><\\/div>\\n                <h2>SELECT YOUR LOCATION TO LOGIN<\\/h2>\\n                            <\\/div>\\n                <div class=\\\"columns two-columns\\\" data-aos=\\\"fade-up\\\">\\n                            <div class=\\\"indiv-column\\\">\\n                                            <div class=\\\"column-image-normal\\\">\\n                                                            <img decoding=\\\"async\\\" src=\\\"https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/sites\\/197\\/2023\\/11\\/09212939\\/OMA-LOGO-White.png\\\" alt=\\\"\\\">\\n                                                    <\\/div>\\n                                                                                    <div class=\\\"column-title\\\">SAN FRANCISCO<\\/div>\\n                                                            <p>To log into your OMA San Francisco member portal, click the link below.<\\/p>\\n<p style=\\\"text-align: center;\\\"><a class=\\\"btn btn-solid btn-color-primary\\\" style=\\\"margin: 0 auto; display: table; float: none;\\\" href=\\\"https:\\/\\/cp.mystudio.io\\/Mobile\\/?=omasf\\/1065\\/\\/\\/1625526807\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">Login Here<\\/a><\\/p>\\n                                    <\\/div>\\n                            <div class=\\\"indiv-column\\\">\\n                                            <div class=\\\"column-image-normal\\\">\\n                                                            <img decoding=\\\"async\\\" src=\\\"https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/sites\\/197\\/2023\\/11\\/09212939\\/OMA-LOGO-White.png\\\" alt=\\\"\\\">\\n                                                    <\\/div>\\n                                                                                    <div class=\\\"column-title\\\">MILLBRAE<\\/div>\\n                                                            <p>To log into your OMA Millbrae member portal, click the link below.<\\/p>\\n<p style=\\\"text-align: center;\\\"><a class=\\\"btn btn-solid btn-color-primary\\\" style=\\\"margin: 0 auto; display: table; float: none;\\\" href=\\\"https:\\/\\/cp.mystudio.io\\/Mobile\\/?=omamb\\/799\\/\\/\\/1625536229\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">Login Here<\\/a><\\/p>\\n                                    <\\/div>\\n                    <\\/div>\\n    <\\/div>\\n<\\/div>\",\"protected\":false},\"excerpt\":{\"rendered\":\"\",\"protected\":false},\"author\":1,\"featured_media\":0,\"parent\":0,\"menu_order\":38,\"comment_status\":\"closed\",\"ping_status\":\"closed\",\"template\":\"\",\"meta\":{\"_acf_changed\":false,\"footnotes\":\"\"},\"wf_page_folders\":[],\"class_list\":[\"post-1200\",\"page\",\"type-page\",\"status-publish\",\"hentry\"],\"acf\":{\"hide_banner\":false,\"topper_title\":\"\",\"topper_description\":\"\",\"marketing_codes\":\"\"},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/1200\",\"targetHints\":{\"allow\":[\"GET\"]}}],\"collection\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\"}],\"about\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/types\\/page\"}],\"author\":[{\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/users\\/1\"}],\"replies\":[{\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/comments?post=1200\"}],\"version-history\":[{\"count\":0,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/1200\\/revisions\"}],\"wp:attachment\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/media?parent=1200\"}],\"wp:term\":[{\"taxonomy\":\"wf_page_folders\",\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/wf_page_folders?post=1200\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}}",
+    "headings": [],
+    "ctas": [],
+    "inferred_intent": {
+      "primary": "about",
+      "secondary": [
+        "contact",
+        "gallery"
+      ]
+    },
+    "hierarchy_summary": "No headings found"
+  },
+  "images": [],
+  "third_party": {
+    "analytics": [],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}

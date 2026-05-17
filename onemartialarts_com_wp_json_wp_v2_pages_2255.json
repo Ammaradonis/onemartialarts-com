@@ -1,0 +1,78 @@
+{
+  "page": {
+    "url": "https://onemartialarts.com/wp-json/wp/v2/pages/2255",
+    "title": "",
+    "meta_description": "",
+    "canonical": "",
+    "crawl_timestamp": "2026-05-08T20:32:10.662Z",
+    "redirect_chain": [],
+    "status_code": 200,
+    "content_type": "application/json"
+  },
+  "frameworks": {
+    "detected": [],
+    "versions": {}
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://onemartialarts.com/wp-json/wp/v2/pages/2255",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778272330714,
+          "endTime": 1778272332610,
+          "duration": 1896
+        }
+      }
+    ],
+    "third_party_domains": [
+      "onemartialarts.com"
+    ],
+    "aggregates": {
+      "total_requests": 1,
+      "by_type": {
+        "document": 1
+      },
+      "failed": 0,
+      "avg_response_time": 1896
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 7,
+    "max_depth": 3,
+    "script_counts": {
+      "inline": 0,
+      "external": 0,
+      "async": 0,
+      "defer": 0,
+      "blocking": 0
+    },
+    "blocking_resources": []
+  },
+  "content": {
+    "visible_text": "{\"id\":2255,\"date\":\"2022-09-15T01:52:24\",\"date_gmt\":\"2022-09-15T01:52:24\",\"guid\":{\"rendered\":\"https:\\/\\/onemartialarts.com\\/?page_id=2255\"},\"modified\":\"2024-10-24T00:15:00\",\"modified_gmt\":\"2024-10-24T00:15:00\",\"slug\":\"join-our-team\",\"status\":\"publish\",\"type\":\"page\",\"link\":\"https:\\/\\/onemartialarts.com\\/join-our-team\\/\",\"title\":{\"rendered\":\"Join Our Team\"},\"content\":{\"rendered\":\"<div id=\\\"block_3a3ee8ca73cacab51c97f103c60e527c\\\" class=\\\"module block_3a3ee8ca73cacab51c97f103c60e527c content-centered all dark-font normal-font  p-t-large p-b-large capitalize-font normal-font \\\" style=\\\"background:;\\\">\\n    <style>\\n        .block_3a3ee8ca73cacab51c97f103c60e527c .banner-bg-gradient {\\n            background: linear-gradient(180deg,  0%,  100%);\\n            position: absolute;\\n            top: 0px;\\n            right: 0px;\\n            bottom: 0px;\\n            left: 0px;\\n        }\\n    <\\/style>\\n    <div class=\\\"banner-bg-gradient\\\"><\\/div>\\n    <div class=\\\"container\\\">    \\n        <div class=\\\"content-centered-container font-left\\\" data-aos=\\\"fade-down\\\">\\n            <div class=\\\"content-sub-header\\\">Be Part of Something Special<\\/div>\\n            <h2>After School Support Team<\\/h2>\\n            <p>Are you passionate about supporting the younger generation live their best life? Then come join the team at the One After School Program &amp; Heritage School.<\\/p>\\n<p>Our purpose is too safely and confidently serve our families in the Millbrae Elementary School District at the highest level. To fulfill this goal, we constantly improve upon everything we do to better the experience we offer for both our team and families we serve.<\\/p>\\n<p>From safely transporting kids from local elementary schools, to life skills and martial arts education, and homework support,\\u00a0 you can be confident that we are always investing in ways to better our culture and experience!<\\/p>\\n<p><img decoding=\\\"async\\\" class=\\\"aligncenter size-full wp-image-2264\\\" src=\\\"https:\\/\\/onemartialarts.com\\/wp-content\\/uploads\\/sites\\/197\\/2022\\/09\\/PR_0824.jpg\\\" alt=\\\"\\\" width=\\\"100%\\\" srcset=\\\"https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/sites\\/197\\/2022\\/09\\/15015700\\/PR_0824.jpg 650w, https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/sites\\/197\\/2022\\/09\\/15015700\\/PR_0824-300x213.jpg 300w, https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/sites\\/197\\/2022\\/09\\/15015700\\/PR_0824-600x426.jpg 600w, https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/sites\\/197\\/2022\\/09\\/15015700\\/PR_0824-400x284.jpg 400w\\\" sizes=\\\"(max-width: 650px) 100vw, 650px\\\" \\/><\\/p>\\n                    <\\/div>\\n    <\\/div>\\n<\\/div>\\n\\n\\n<div id=\\\"block_e95b1fec5b52254413f08455d78c5cdf\\\" class=\\\"module block_e95b1fec5b52254413f08455d78c5cdf content-columns all light-font capitalize-font normal-font  p-t-large p-b-small \\\" style=\\\"background:#191919;\\\">\\n    <style>\\n        .indiv-column svg path {\\n                            fill: ;\\n                    }\\n        .block_e95b1fec5b52254413f08455d78c5cdf .banner-bg-gradient {\\n            background: linear-gradient(180deg,  0%,  100%);\\n            position: absolute;\\n            top: 0px;\\n            right: 0px;\\n            bottom: 0px;\\n            left: 0px;\\n        }\\n    <\\/style>\\n    <div class=\\\"banner-bg-gradient\\\"><\\/div>\\n    <div class=\\\"container font-left\\\">    \\n                    <div class=\\\"module-header\\\" data-aos=\\\"fade-down\\\">\\n                <div class=\\\"content-sub-header\\\"><\\/div>\\n                <h2>Our Available Positions<\\/h2>\\n                            <\\/div>\\n                <div class=\\\"columns two-columns\\\" data-aos=\\\"fade-up\\\">\\n                            <div class=\\\"indiv-column\\\">\\n                                                                                    <div class=\\\"column-title\\\">Summer Camp Support Team<\\/div>\\n                                                            <ul>\\n<li>Monday &#8211; Friday, 8:00am &#8211; 6:30pm.<\\/li>\\n<\\/ul>\\n<p><img decoding=\\\"async\\\" class=\\\"aligncenter size-full wp-image-2264\\\" src=\\\"https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/onemartialarts.com\\/2024\\/04\\/17042841\\/jointeam-scst.png\\\" alt=\\\"\\\" width=\\\"100%\\\" \\/><\\/p>\\n<p>We are looking for reliable, eager-to-learn, and positive-attitude team players who love working with children between the ages of five and twelve for our summer camp.<\\/p>\\n<p>Experience working with kids would be excellent, but we are more inspired by people who are patient, supportive, and kind to our campers. We will teach you how to keep the kids safe and having fun.<\\/p>\\n<p>Your support will encompass supporting outdoor, indoor, and recreational activities and helping kids create fun memories.<br \\/>\\nThis work experience can be a great feature on your college resume. We encourage all those who care to apply.<\\/p>\\n<p>20 &#8211; 30 hours per week<br \\/>\\nMorning and Afternoon Shifts<br \\/>\\nAvailable Monday \\u2013 Friday<\\/p>\\n<p>Be willing to submit it for a background check.<\\/p>\\n<p><a class=\\\"btn btn-solid btn-color-primary btn-font- \\\" href=\\\"https:\\/\\/forms.gle\\/9vTWSJa4XkHGrU6J6\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">Click Here to Apply<\\/a><\\/p>\\n                                    <\\/div>\\n                            <div class=\\\"indiv-column\\\">\\n                                                                                    <div class=\\\"column-title\\\">After School Support Team<\\/div>\\n                                                            <ul>\\n<li>Monday &#8211; Friday, 3pm &#8211; 6:30pm.<\\/li>\\n<\\/ul>\\n<p><center><img decoding=\\\"async\\\" src=\\\"https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/onemartialarts.com\\/2024\\/04\\/17043601\\/jointeam-asst.png\\\" alt=\\\"\\\" width=\\\"80%\\\" \\/><\\/center><\\/p>\\n<p>Please fill out this form thoroughly to apply for the position of &#8220;Afterschool Support Team.&#8221;<\\/p>\\n<p>We are looking for reliable, eager-to-learn, and positive-attitude team players who love working with children between the ages of five and twelve for our afterschool program.<\\/p>\\n<p>While experience working with children is beneficial, we are more interested in individuals who are patient, supportive, and kind. Your personal qualities are what will make a difference in our afterschool program.<\\/p>\\n<p>Your support will be to facilitate recreational activities and help kids with homework.<\\/p>\\n<p>You must be available to work afterschool until 6:30 pm Monday &#8211; Friday.<\\/p>\\n<p>This work experience can be a great feature on your college resume. We encourage all those who care to apply.<\\/p>\\n<p>15 hours per week<br \\/>\\nFlexible scheduling offered<br \\/>\\nAvailable Monday \\u2013 Friday<br \\/>\\n3 pm &#8211; 6:30 pm.<\\/p>\\n<p>Be willing to submit it for a background check.<\\/p>\\n<p><a class=\\\"btn btn-solid btn-color-primary btn-font- \\\" href=\\\"https:\\/\\/forms.gle\\/B9nVGPPaPnTDaKPj6\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">Click Here to Apply<\\/a><br \\/><\\/br><br \\/><\\/br><\\/p>\\n                                    <\\/div>\\n                            <div class=\\\"indiv-column\\\">\\n                                                                                    <div class=\\\"column-title\\\">After School Coordinator<\\/div>\\n                                                            <ul>\\n<li>Monday &#8211; Friday, 12:00pm &#8211; 6:30pm.<\\/li>\\n<\\/ul>\\n<p><img decoding=\\\"async\\\" class=\\\"aligncenter size-full wp-image-2264\\\" src=\\\"https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/sites\\/197\\/2022\\/09\\/17065911\\/jointeam-asc.png\\\" alt=\\\"\\\" width=\\\"100%\\\" \\/><\\/p>\\n<p>We are looking for an after-school and summer camp coordinator to work with children all year round between the ages of five to twelve. Your position will be to lead the after school program then roll into summer camp fun!<\\/p>\\n<p>We are hoping you are experienced in working with children ages 5 to 12 in the areas of homework support and creating and coordinating total summer fun! You will be working with these kids all year round so we want to be sure you have the right heart and structure to do so.<\\/p>\\n<p>You will be responsible for supervising children and keeping them safe. Your duties will include supporting children and young teenagers outdoor, indoor, and recreational skills in the summer and help with homework during school terms in the after school program. You will oversee and plan camp activities plus learn, influence, and implement an after school program that will complement their homework time and learning skills.<\\/p>\\n<p><a class=\\\"btn btn-solid btn-color-primary btn-font- \\\" href=\\\"https:\\/\\/docs.google.com\\/forms\\/d\\/e\\/1FAIpQLSd7DgNtPOWPyMoJi0yDJx1zn1oWBvfJ4mvkJUv69zElP21xSg\\/viewform\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">Click Here to Apply<\\/a><\\/p>\\n                                    <\\/div>\\n                            <div class=\\\"indiv-column\\\">\\n                                                                                    <div class=\\\"column-title\\\">Part-Time Driver<\\/div>\\n                                                            <ul>\\n<li>Monday \\u2013 Friday, 12:00pm \\u2013 3:00pm.<\\/li>\\n<\\/ul>\\n<p><img decoding=\\\"async\\\" class=\\\"aligncenter size-full wp-image-2264\\\" src=\\\"https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/sites\\/197\\/2022\\/09\\/17070929\\/jointeam-asd.png\\\" alt=\\\"\\\" width=\\\"100%\\\" \\/><\\/p>\\n<p>Live your best life by joining the One After School Program and Heritage School family. Make a difference by safely transporting kids from several local elementary schools in Millbrae to our facility. You must appreciate being around kids, be kind, patient, a team player, reliable, dependable, and have a positive attitude.<\\/p>\\n<p>Available Monday \\u2013 Friday, 12pm \\u2013 3pm.<br \\/>\\nPart-time Hours (10 \\u2013 20 hours per week)<br \\/>\\n$24 per hour.<\\/p>\\n<p>Must have a clean driving record and be willing to submit to background check.<\\/p>\\n<p><a class=\\\"btn btn-solid btn-color-primary btn-font- \\\" href=\\\"https:\\/\\/docs.google.com\\/forms\\/d\\/e\\/1FAIpQLSe5xCOyshD9H6BFUib4RwDmlN20uTk0XZk3s6z5VGpxhJdjXg\\/viewform\\\" target=\\\"_blank\\\" rel=\\\"noopener\\\">Click Here to Apply<\\/a><\\/p>\\n                                    <\\/div>\\n                    <\\/div>\\n    <\\/div>\\n<\\/div>\",\"protected\":false},\"excerpt\":{\"rendered\":\"\",\"protected\":false},\"author\":1,\"featured_media\":0,\"parent\":0,\"menu_order\":2,\"comment_status\":\"closed\",\"ping_status\":\"closed\",\"template\":\"\",\"meta\":{\"_acf_changed\":false,\"footnotes\":\"\"},\"wf_page_folders\":[],\"class_list\":[\"post-2255\",\"page\",\"type-page\",\"status-publish\",\"hentry\"],\"acf\":{\"hide_banner\":true,\"topper_title\":\"\",\"topper_description\":\"\",\"marketing_codes\":\"\"},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/2255\",\"targetHints\":{\"allow\":[\"GET\"]}}],\"collection\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\"}],\"about\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/types\\/page\"}],\"author\":[{\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/users\\/1\"}],\"replies\":[{\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/comments?post=2255\"}],\"version-history\":[{\"count\":153,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/2255\\/revisions\"}],\"predecessor-version\":[{\"id\":3714,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/2255\\/revisions\\/3714\"}],\"wp:attachment\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/media?parent=2255\"}],\"wp:term\":[{\"taxonomy\":\"wf_page_folders\",\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/wf_page_folders?post=2255\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}}",
+    "headings": [],
+    "ctas": [],
+    "inferred_intent": {
+      "primary": "instructors",
+      "secondary": [
+        "kids",
+        "about",
+        "programs"
+      ]
+    },
+    "hierarchy_summary": "No headings found"
+  },
+  "images": [],
+  "third_party": {
+    "analytics": [],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}

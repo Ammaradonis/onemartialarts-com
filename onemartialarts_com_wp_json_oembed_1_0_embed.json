@@ -1,0 +1,76 @@
+{
+  "page": {
+    "url": "https://onemartialarts.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fonemartialarts.com%2F2026%2F05%2F03%2Fhow-to-live-your-best-life%2F",
+    "title": "",
+    "meta_description": "",
+    "canonical": "",
+    "crawl_timestamp": "2026-05-08T20:54:58.430Z",
+    "redirect_chain": [],
+    "status_code": 200,
+    "content_type": "application/json"
+  },
+  "frameworks": {
+    "detected": [],
+    "versions": {}
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://onemartialarts.com/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fonemartialarts.com%2F2026%2F05%2F03%2Fhow-to-live-your-best-life%2F",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778273698451,
+          "endTime": 1778273699536,
+          "duration": 1085
+        }
+      }
+    ],
+    "third_party_domains": [
+      "onemartialarts.com"
+    ],
+    "aggregates": {
+      "total_requests": 1,
+      "by_type": {
+        "document": 1
+      },
+      "failed": 0,
+      "avg_response_time": 1085
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 7,
+    "max_depth": 3,
+    "script_counts": {
+      "inline": 0,
+      "external": 0,
+      "async": 0,
+      "defer": 0,
+      "blocking": 0
+    },
+    "blocking_resources": []
+  },
+  "content": {
+    "visible_text": "{\"version\":\"1.0\",\"provider_name\":\"One Martial Arts\",\"provider_url\":\"https:\\/\\/onemartialarts.com\",\"author_name\":\"stephenreinstein\",\"author_url\":\"https:\\/\\/onemartialarts.com\\/author\\/stephenreinstein\\/\",\"title\":\"How to Live Your Best Life\",\"type\":\"rich\",\"width\":600,\"height\":338,\"html\":\"<blockquote class=\\\"wp-embedded-content\\\" data-secret=\\\"8vIJg7imPh\\\"><a href=\\\"https:\\/\\/onemartialarts.com\\/2026\\/05\\/03\\/how-to-live-your-best-life\\/\\\">How to Live Your Best Life<\\/a><\\/blockquote><iframe sandbox=\\\"allow-scripts\\\" security=\\\"restricted\\\" src=\\\"https:\\/\\/onemartialarts.com\\/2026\\/05\\/03\\/how-to-live-your-best-life\\/embed\\/#?secret=8vIJg7imPh\\\" width=\\\"600\\\" height=\\\"338\\\" title=\\\"&#8220;How to Live Your Best Life&#8221; &#8212; One Martial Arts\\\" data-secret=\\\"8vIJg7imPh\\\" frameborder=\\\"0\\\" marginwidth=\\\"0\\\" marginheight=\\\"0\\\" scrolling=\\\"no\\\" class=\\\"wp-embedded-content\\\"><\\/iframe><script type=\\\"text\\/javascript\\\">\\n\\/* <![CDATA[ *\\/\\n\\/*! This file is auto-generated *\\/\\n!function(d,l){\\\"use strict\\\";l.querySelector&&d.addEventListener&&\\\"undefined\\\"!=typeof URL&&(d.wp=d.wp||{},d.wp.receiveEmbedMessage||(d.wp.receiveEmbedMessage=function(e){var t=e.data;if((t||t.secret||t.message||t.value)&&!\\/[^a-zA-Z0-9]\\/.test(t.secret)){for(var s,r,n,a=l.querySelectorAll('iframe[data-secret=\\\"'+t.secret+'\\\"]'),o=l.querySelectorAll('blockquote[data-secret=\\\"'+t.secret+'\\\"]'),c=new RegExp(\\\"^https?:$\\\",\\\"i\\\"),i=0;i<o.length;i++)o[i].style.display=\\\"none\\\";for(i=0;i<a.length;i++)s=a[i],e.source===s.contentWindow&&(s.removeAttribute(\\\"style\\\"),\\\"height\\\"===t.message?(1e3<(r=parseInt(t.value,10))?r=1e3:~~r<200&&(r=200),s.height=r):\\\"link\\\"===t.message&&(r=new URL(s.getAttribute(\\\"src\\\")),n=new URL(t.value),c.test(n.protocol))&&n.host===r.host&&l.activeElement===s&&(d.top.location.href=t.value))}},d.addEventListener(\\\"message\\\",d.wp.receiveEmbedMessage,!1),l.addEventListener(\\\"DOMContentLoaded\\\",function(){for(var e,t,s=l.querySelectorAll(\\\"iframe.wp-embedded-content\\\"),r=0;r<s.length;r++)(t=(e=s[r]).getAttribute(\\\"data-secret\\\"))||(t=Math.random().toString(36).substring(2,12),e.src+=\\\"#?secret=\\\"+t,e.setAttribute(\\\"data-secret\\\",t)),e.contentWindow.postMessage({message:\\\"ready\\\",secret:t},\\\"*\\\")},!1)))}(window,document);\\n\\/\\/# sourceURL=https:\\/\\/onemartialarts.com\\/wp-includes\\/js\\/wp-embed.min.js\\n\\/* ]]> *\\/\\n<\\/script>\\n\",\"thumbnail_url\":\"https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/onemartialarts.com\\/2026\\/05\\/03062354\\/ITL-Beach-600x401.jpg\",\"thumbnail_width\":600,\"thumbnail_height\":401}",
+    "headings": [],
+    "ctas": [],
+    "inferred_intent": {
+      "primary": "programs",
+      "secondary": [
+        "contact"
+      ]
+    },
+    "hierarchy_summary": "No headings found"
+  },
+  "images": [],
+  "third_party": {
+    "analytics": [],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}

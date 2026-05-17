@@ -1,0 +1,7 @@
+/*
+  Content-Security-Policy: frame-ancestors https://combatconversions.online https://www.combatconversions.online
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: interest-cohort=()
+  Cross-Origin-Resource-Policy: cross-origin
+  Cache-Control: public, max-age=300, s-maxage=86400

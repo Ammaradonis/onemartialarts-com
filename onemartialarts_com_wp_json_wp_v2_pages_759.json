@@ -1,0 +1,77 @@
+{
+  "page": {
+    "url": "https://onemartialarts.com/wp-json/wp/v2/pages/759",
+    "title": "",
+    "meta_description": "",
+    "canonical": "",
+    "crawl_timestamp": "2026-05-08T20:30:48.314Z",
+    "redirect_chain": [],
+    "status_code": 200,
+    "content_type": "application/json"
+  },
+  "frameworks": {
+    "detected": [],
+    "versions": {}
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://onemartialarts.com/wp-json/wp/v2/pages/759",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778272248328,
+          "endTime": 1778272249861,
+          "duration": 1533
+        }
+      }
+    ],
+    "third_party_domains": [
+      "onemartialarts.com"
+    ],
+    "aggregates": {
+      "total_requests": 1,
+      "by_type": {
+        "document": 1
+      },
+      "failed": 0,
+      "avg_response_time": 1533
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 7,
+    "max_depth": 3,
+    "script_counts": {
+      "inline": 0,
+      "external": 0,
+      "async": 0,
+      "defer": 0,
+      "blocking": 0
+    },
+    "blocking_resources": []
+  },
+  "content": {
+    "visible_text": "{\"id\":759,\"date\":\"2021-05-26T21:44:29\",\"date_gmt\":\"2021-05-26T21:44:29\",\"guid\":{\"rendered\":\"https:\\/\\/onemartialarts.com\\/?page_id=759\"},\"modified\":\"2024-10-24T00:09:44\",\"modified_gmt\":\"2024-10-24T00:09:44\",\"slug\":\"our-culture\",\"status\":\"publish\",\"type\":\"page\",\"link\":\"https:\\/\\/onemartialarts.com\\/about-us\\/our-culture\\/\",\"title\":{\"rendered\":\"Our Culture\"},\"content\":{\"rendered\":\"<div id=\\\"block_be7add574927f46025f15d040d7290aa\\\" class=\\\"module block_be7add574927f46025f15d040d7290aa content-video-embed all dark-font  p-t-large p-b-large \\\" style=\\\"background:;\\\">\\n    <div class=\\\"container\\\">    \\n        <div class=\\\"content-video-container\\\" data-aos=\\\"fade-down\\\">\\n            <div class=\\\"video-responsive\\\">\\n                <iframe loading=\\\"lazy\\\" width=\\\"560\\\" height=\\\"315\\\" src=\\\"https:\\/\\/www.youtube.com\\/embed\\/VzQKWroYBOY\\\" title=\\\"YouTube video player\\\" frameborder=\\\"0\\\" allow=\\\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\\\" allowfullscreen><\\/iframe>            <\\/div>\\n        <\\/div>\\n    <\\/div>\\n<\\/div>\\n\\n<div id=\\\"block_05370d7455ab39d4594c4acc8f168480\\\" class=\\\"module block_05370d7455ab39d4594c4acc8f168480 content-centered all dark-font normal-font  p-t-none p-b-large capitalize-font normal-font \\\" style=\\\"background:;\\\">\\n    <style>\\n        .block_05370d7455ab39d4594c4acc8f168480 .banner-bg-gradient {\\n            background: linear-gradient(180deg,  0%,  100%);\\n            position: absolute;\\n            top: 0px;\\n            right: 0px;\\n            bottom: 0px;\\n            left: 0px;\\n        }\\n    <\\/style>\\n    <div class=\\\"banner-bg-gradient\\\"><\\/div>\\n    <div class=\\\"container\\\">    \\n        <div class=\\\"content-centered-container font-left\\\" data-aos=\\\"fade-down\\\">\\n            <div class=\\\"content-sub-header\\\"><\\/div>\\n            <h2>Dedicated To Serving You To Live Your Best Life<\\/h2>\\n            <p>One Martial Arts purpose is to serve our students, members, and families at the highest level. To fulfill this goal, we constantly improve upon every thing we do to better the experience we offer. From curriculum development and life-skills education, to staff training and constantly updating our facilities, you can be confident we are always investing in ways to better serve you.<\\/p>\\n<p>We are grateful to extend this service to the community and give back in every way possible to our schools and other organizations because we genuinely care about making a difference. One Martial Arts believe that through giving back, we offer the best example as to why many people choose to be part of our culture.<\\/p>\\n<p>Our focus is on an environment of LEARNING. We believe that it is the path to constant growth and improvement. We invest our time and resources to provide progressive teaching methods, character development and a curriculum that is fun and effective. One Martial Arts is dedicated to cultivating an environment that inspires our students, members, and families to live their best life.<\\/p>\\n<p><img loading=\\\"lazy\\\" decoding=\\\"async\\\" class=\\\"alignnone size-full wp-image-858\\\" src=\\\"https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/sites\\/197\\/2021\\/06\\/02185639\\/newbelisoauto.jpg\\\" alt=\\\"\\\" width=\\\"200\\\" height=\\\"100\\\" \\/><\\/p>\\n<p>Brannon Beliso, Founder<\\/p>\\n                    <\\/div>\\n    <\\/div>\\n<\\/div>\\n\\n<div id=\\\"block_d2527639f6077fb70a32037332c502a4\\\" class=\\\"module block_d2527639f6077fb70a32037332c502a4 content-logo-bar all light-font capitalize-font normal-font  p-t-small p-b-small \\\" style=\\\"background:#141414;\\\">\\n    <div class=\\\"container\\\">\\n                    <div class=\\\"module-header\\\">\\n                <div data-aos=\\\"fade-down\\\">\\n                    <div class=\\\"content-sub-header\\\">OUR COMMUNITY RECOGNITIONS<\\/div>\\n                    <h2><\\/h2>\\n                                    <\\/div>\\n            <\\/div>\\n                <div class=\\\"all-logos one-logos\\\">\\n                                            \\n                <div class=\\\"indiv-logo small-logo\\\">\\n                                            <img decoding=\\\"async\\\" src=\\\"https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/onemartialarts.com\\/2024\\/10\\/23235954\\/awards-mobilev5.png\\\" alt=\\\"\\\" \\/>\\n                                    <\\/div>\\n                    <\\/div>\\n    <\\/div>\\n<\\/div>\",\"protected\":false},\"excerpt\":{\"rendered\":\"\",\"protected\":false},\"author\":1,\"featured_media\":0,\"parent\":509,\"menu_order\":50,\"comment_status\":\"closed\",\"ping_status\":\"closed\",\"template\":\"\",\"meta\":{\"_acf_changed\":false,\"footnotes\":\"\"},\"wf_page_folders\":[],\"class_list\":[\"post-759\",\"page\",\"type-page\",\"status-publish\",\"hentry\"],\"acf\":{\"hide_banner\":true,\"topper_title\":\"\",\"topper_description\":\"\",\"marketing_codes\":\"\"},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/759\",\"targetHints\":{\"allow\":[\"GET\"]}}],\"collection\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\"}],\"about\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/types\\/page\"}],\"author\":[{\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/users\\/1\"}],\"replies\":[{\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/comments?post=759\"}],\"version-history\":[{\"count\":5,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/759\\/revisions\"}],\"predecessor-version\":[{\"id\":3707,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/759\\/revisions\\/3707\"}],\"up\":[{\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/509\"}],\"wp:attachment\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/media?parent=759\"}],\"wp:term\":[{\"taxonomy\":\"wf_page_folders\",\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/wf_page_folders?post=759\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}}",
+    "headings": [],
+    "ctas": [],
+    "inferred_intent": {
+      "primary": "programs",
+      "secondary": [
+        "instructors",
+        "gallery"
+      ]
+    },
+    "hierarchy_summary": "No headings found"
+  },
+  "images": [],
+  "third_party": {
+    "analytics": [],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}

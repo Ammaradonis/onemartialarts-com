@@ -1,0 +1,2648 @@
+{
+  "page": {
+    "url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+    "original_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2",
+    "title": "Happy New Year | One Martial Arts",
+    "meta_description": "",
+    "canonical": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+    "crawl_timestamp": "2026-05-08T20:44:47.002Z",
+    "redirect_chain": [
+      "https://onemartialarts.com/2026/01/01/happy-new-year-2",
+      "https://onemartialarts.com/2026/01/01/happy-new-year-2/"
+    ],
+    "status_code": 200,
+    "content_type": "text/html"
+  },
+  "frameworks": {
+    "detected": [
+      "jQuery",
+      "WordPress"
+    ],
+    "versions": {
+      "jQuery": "3.7.1",
+      "WordPress": "6.9.4"
+    }
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://onemartialarts.com/2026/01/01/happy-new-year-2",
+        "method": "GET",
+        "status": 301,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778273087045,
+          "endTime": 1778273088579,
+          "duration": 1534
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778273088597,
+          "endTime": 1778273090618,
+          "duration": 2021
+        }
+      },
+      {
+        "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-VXYVR4ZGED&gtm=45je6562h1v9133285700za200zd9133285700&_p=1778273071819&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=AAAAAAQ&are=1&cid=1796274567.1778271733&frm=0&pscdl=noapi&rcb=13&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=2&tag_exp=0~115616985~115938466~115938469~118463261&sid=1778271733&sct=1&seg=1&dl=https%3A%2F%2Fonemartialarts.com%2Fcategory%2Fblogs%2F&dt=How%20to%20Live%20Your%20Best%20Life%20%7C%20One%20Martial%20Arts&en=user_engagement&gap.plf=5&_et=18080&tfd=117788",
+        "method": "POST",
+        "status": 0,
+        "type": "fetch",
+        "initiator": "failed: net::ERR_ABORTED",
+        "timing": null
+      },
+      {
+        "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-HKNFHE312V&gtm=45je6562v9136884156za20g&_p=1778273071819&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=EAAIAGQC&are=1&cid=1796274567.1778271733&frm=0&ir=1&pscdl=noapi&rcb=18&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&gaf=2&_s=2&tag_exp=0~115938466~115938468~118463262~118719170&sid=1778271735&sct=1&seg=1&dl=https%3A%2F%2Fonemartialarts.com%2Fcategory%2Fblogs%2F&dt=How%20to%20Live%20Your%20Best%20Life%20%7C%20One%20Martial%20Arts&en=user_engagement&_et=13781&tfd=117804",
+        "method": "POST",
+        "status": 0,
+        "type": "fetch",
+        "initiator": "failed: net::ERR_ABORTED",
+        "timing": null
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-core-646e1bd2528bea8047fc4b54cd785853b310175b//css/mm-form.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273091217,
+          "endTime": 1778273091315,
+          "duration": 98
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-includes/css/dashicons.min.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273091342,
+          "endTime": 1778273091533,
+          "duration": 191
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-includes/js/thickbox/thickbox.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273091541,
+          "endTime": 1778273091701,
+          "duration": 160
+        }
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Spartan%3Awght%40300%3B400%3B500%3B700&display=swap&ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273091726,
+          "endTime": 1778273092082,
+          "duration": 356
+        }
+      },
+      {
+        "url": "https://fonts.googleapis.com/css2?family=Nunito+Sans%3Aital%2Cwght%400%2C300%3B0%2C400%3B0%2C700%3B1%2C600%3B1%2C700&display=swap&ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273092164,
+          "endTime": 1778273092500,
+          "duration": 336
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/plugins/pojo-accessibility/assets/css/style.min.css?ver=1.0.0",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273092514,
+          "endTime": 1778273092671,
+          "duration": 157
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/build/style.min.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273092683,
+          "endTime": 1778273092915,
+          "duration": 232
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/build/mm-quiz.min.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273092925,
+          "endTime": 1778273093124,
+          "duration": 199
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-qr-code-90a68b34132164f16151ccf7bc7d6035bcb408f8/modules/inc/assets/css/tw-bs4.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273093236,
+          "endTime": 1778273093367,
+          "duration": 131
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-qr-code-90a68b34132164f16151ccf7bc7d6035bcb408f8/modules/css/front.css?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273093374,
+          "endTime": 1778273093563,
+          "duration": 189
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/spartan/v22/l7gAbjR61M69yt8Z8w6FZf9WoBxdBrGFuW6O.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273093580,
+          "endTime": 1778273093761,
+          "duration": 181
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/spartan/v22/l7gAbjR61M69yt8Z8w6FZf9WoBxdBrG3uW6O.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273093772,
+          "endTime": 1778273093888,
+          "duration": 116
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/spartan/v22/l7gAbjR61M69yt8Z8w6FZf9WoBxdBrFivm6O.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273093894,
+          "endTime": 1778273094029,
+          "duration": 135
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/nunitosans/v19/pe1kMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwXeVy3GboJ0kTHmpR8FUg.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273094276,
+          "endTime": 1778273094446,
+          "duration": 170
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/nunitosans/v19/pe1kMImSLYBIv1o4X1M8cce4OdVisMz5nZRqy6cmmmU3t2FQWEAEOvV9wNvrwlNstMKW3Y6K5WMwXeVy3GboJ0kTHmpo8FUg.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273094451,
+          "endTime": 1778273094626,
+          "duration": 175
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/nunitosans/v19/pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4G1ilntA.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273094638,
+          "endTime": 1778273094786,
+          "duration": 148
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/nunitosans/v19/pe1mMImSLYBIv1o4X1M8ce2xCx3yop4tQpF_MeTm0lfGWVpNn64CL7U8upHZIbMV51Q42ptCp5F5bxqqtQ1yiU4GMS5ntA.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273094800,
+          "endTime": 1778273094929,
+          "duration": 129
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/fonts/fontawesome/fa-brands-400.woff2",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273094936,
+          "endTime": 1778273095058,
+          "duration": 122
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/fonts/fontawesome/fa-solid-900.woff2",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273095081,
+          "endTime": 1778273095191,
+          "duration": 110
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2026/02/18180804/NIKKI.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273095775,
+          "endTime": 1778273097489,
+          "duration": 1714
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/12/15054758/Imen-Kammoun.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273097499,
+          "endTime": 1778273099516,
+          "duration": 2017
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/10/26192656/unnamed.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273099522,
+          "endTime": 1778273100107,
+          "duration": 585
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/10/26052639/Dalia.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273100124,
+          "endTime": 1778273100481,
+          "duration": 357
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/10/26052201/Adrtiana.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273100482,
+          "endTime": 1778273100601,
+          "duration": 119
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/06/11191445/unnamed.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273100603,
+          "endTime": 1778273100701,
+          "duration": 98
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/16000605/testimonial-yelp-blank.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273100705,
+          "endTime": 1778273100807,
+          "duration": 102
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/05/06184448/unnamed-2.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273100810,
+          "endTime": 1778273100924,
+          "duration": 114
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/05/06180312/ls.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273100927,
+          "endTime": 1778273101023,
+          "duration": 96
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/05/06180054/120s.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273101025,
+          "endTime": 1778273101114,
+          "duration": 89
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/05/03222545/unnamed-1.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273101116,
+          "endTime": 1778273101222,
+          "duration": 106
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/05/03221538/unnamed.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273101225,
+          "endTime": 1778273101323,
+          "duration": 98
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/04/28223907/Ada-Wong.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273101328,
+          "endTime": 1778273101431,
+          "duration": 103
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/03/24071824/john.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273101435,
+          "endTime": 1778273101532,
+          "duration": 97
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/03/19040330/Tiffany-Yu.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273101539,
+          "endTime": 1778273101638,
+          "duration": 99
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/02/27082119/Will-P.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273101641,
+          "endTime": 1778273101753,
+          "duration": 112
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/16000912/testimonial-vivian-w.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273101754,
+          "endTime": 1778273101840,
+          "duration": 86
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/16000723/testimonial-yelp-blank-blue.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273101845,
+          "endTime": 1778273101953,
+          "duration": 108
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15234032/testimonial-b.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273101956,
+          "endTime": 1778273102051,
+          "duration": 95
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15234006/testimonial-h.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273102054,
+          "endTime": 1778273102178,
+          "duration": 124
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15233819/testimonial-s.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273102207,
+          "endTime": 1778273102302,
+          "duration": 95
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15233650/testimonial-lisa-marie-gerard.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273102306,
+          "endTime": 1778273102409,
+          "duration": 103
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15233542/testimonial-r.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273102410,
+          "endTime": 1778273102524,
+          "duration": 114
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15233427/testimonial-a2.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273102525,
+          "endTime": 1778273102617,
+          "duration": 92
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15233311/testimonial-a.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273102620,
+          "endTime": 1778273102718,
+          "duration": 98
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15233155/testimonial-g.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273102719,
+          "endTime": 1778273102828,
+          "duration": 109
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01211832/unnamed-3.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273102831,
+          "endTime": 1778273102940,
+          "duration": 109
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01210629/unnamed-2.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273102941,
+          "endTime": 1778273103075,
+          "duration": 134
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01210338/unnamed-2.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273103075,
+          "endTime": 1778273103176,
+          "duration": 101
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01203716/unnamed-1.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273103180,
+          "endTime": 1778273103285,
+          "duration": 105
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01203416/oma-testimonials-om.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273103288,
+          "endTime": 1778273103393,
+          "duration": 105
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01203008/unnamed-1.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273103394,
+          "endTime": 1778273103501,
+          "duration": 107
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01202722/unnamed.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273103503,
+          "endTime": 1778273103595,
+          "duration": 92
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01202510/unnamed.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273103595,
+          "endTime": 1778273103693,
+          "duration": 98
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01202407/oma-testimonials-anw.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273103695,
+          "endTime": 1778273103803,
+          "duration": 108
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/10/16002127/testimonial-sofia-s.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273103804,
+          "endTime": 1778273103910,
+          "duration": 106
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/09/04190150/unnamed-5.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273103911,
+          "endTime": 1778273104013,
+          "duration": 102
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/09/04185909/unnamed-4.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273104016,
+          "endTime": 1778273104114,
+          "duration": 98
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/09/04185520/unnamed-3.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273104114,
+          "endTime": 1778273104227,
+          "duration": 113
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/09/04184856/unnamed-2.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273104228,
+          "endTime": 1778273104326,
+          "duration": 98
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/04/21160649/Copy-of-Copy-of-COTTON-CANDY-FLYER-1.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273104327,
+          "endTime": 1778273104428,
+          "duration": 101
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2024/03/26040045/asi.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273104429,
+          "endTime": 1778273104530,
+          "duration": 101
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2024/03/26035753/karenkeith.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273104532,
+          "endTime": 1778273104632,
+          "duration": 100
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2024/03/26035131/ls.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273104634,
+          "endTime": 1778273104747,
+          "duration": 113
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2024/02/19034206/Untitled.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273104749,
+          "endTime": 1778273104860,
+          "duration": 111
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2024/02/19033714/343990366_652382343393946_2294843773897908271_n.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273104861,
+          "endTime": 1778273104946,
+          "duration": 85
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21030636/testimonial-maria-k.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273104947,
+          "endTime": 1778273105077,
+          "duration": 130
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21030312/testimonial-amauri-c.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273105079,
+          "endTime": 1778273105197,
+          "duration": 118
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21030154/testimonial-kela-w.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273105198,
+          "endTime": 1778273105295,
+          "duration": 97
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21030037/testimonial-cliff-d.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273105296,
+          "endTime": 1778273105392,
+          "duration": 96
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21025820/testimonial-julie-w.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273105393,
+          "endTime": 1778273105491,
+          "duration": 98
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21025440/testimonial-belinda-p.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273105492,
+          "endTime": 1778273105578,
+          "duration": 86
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21025325/testimonial-stefanie-p.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273105579,
+          "endTime": 1778273105678,
+          "duration": 99
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21025149/testimonial-sharon-b.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273105680,
+          "endTime": 1778273105776,
+          "duration": 96
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21025009/testimonial-fionna-r.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273105778,
+          "endTime": 1778273105878,
+          "duration": 100
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21024849/testimonial-c-g.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273105880,
+          "endTime": 1778273106010,
+          "duration": 130
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21024725/testimonial-amy-j.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273106013,
+          "endTime": 1778273106144,
+          "duration": 131
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/03/13154604/Colorful-Rainbow-Drawer-Cart-Labels-4-%C3%97-6-in-4-%C3%97-4-in-2.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273106144,
+          "endTime": 1778273106240,
+          "duration": 96
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/03/13155003/Colorful-Rainbow-Drawer-Cart-Labels-4-%C3%97-6-in-4-%C3%97-4-in-3-1.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273106241,
+          "endTime": 1778273106300,
+          "duration": 59
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/03/27134315/Colorful-Rainbow-Drawer-Cart-Labels-4-%C3%97-6-in-4-%C3%97-4-in-4-e1678693603748-1.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273106302,
+          "endTime": 1778273106399,
+          "duration": 97
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/02/24002302/Christina-Jee.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273106402,
+          "endTime": 1778273106514,
+          "duration": 112
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/02/24001934/Andi-Trindle-Mersch.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273106516,
+          "endTime": 1778273106622,
+          "duration": 106
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/02/23232823/Kalt-Swartzkopf.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273106623,
+          "endTime": 1778273106716,
+          "duration": 93
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/08/01201608/Christy-Dant.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273106723,
+          "endTime": 1778273106811,
+          "duration": 88
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19042829/Linda-Cheu.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273106812,
+          "endTime": 1778273106902,
+          "duration": 90
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19042618/Hagit-Glickman.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273106905,
+          "endTime": 1778273107028,
+          "duration": 123
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19042243/Michelle-Kletter.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273107029,
+          "endTime": 1778273107128,
+          "duration": 99
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19041732/Dana-Jonas.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273107128,
+          "endTime": 1778273107228,
+          "duration": 100
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19041141/review-meg-sm.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273107231,
+          "endTime": 1778273107331,
+          "duration": 100
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19040143/Catherine-Truong.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273107333,
+          "endTime": 1778273107433,
+          "duration": 100
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19040302/Laurie-Cerefice.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273107440,
+          "endTime": 1778273107537,
+          "duration": 97
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19040412/Meme-Cho.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273107538,
+          "endTime": 1778273107622,
+          "duration": 84
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19034751/285552633_10158794808886381_2141268789952709566_n.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273107623,
+          "endTime": 1778273107665,
+          "duration": 42
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/08232621/58679357_10161492921290532_4367610684922396672_n.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273107666,
+          "endTime": 1778273107708,
+          "duration": 42
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/08232126/ls.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273107712,
+          "endTime": 1778273107798,
+          "duration": 86
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19040553/Jeff-Yasuda.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273107799,
+          "endTime": 1778273107912,
+          "duration": 113
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19040753/Jim-Brennan.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273107914,
+          "endTime": 1778273108032,
+          "duration": 118
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/06/28181449/Sonia-Hishmeh-Hardtke.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273108034,
+          "endTime": 1778273108139,
+          "duration": 105
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/06/28181351/Eliseo-Carreto.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273108140,
+          "endTime": 1778273108306,
+          "duration": 166
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/06/28173006/Michelle-Maltby-Ng.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273108307,
+          "endTime": 1778273108422,
+          "duration": 115
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/06/08202130/123506090_10218532632251201_1390092007859550320_n.jpeg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273108424,
+          "endTime": 1778273108564,
+          "duration": 140
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/06/08201951/32640610_10155560261646662_3014326550775463936_n.jpeg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273108565,
+          "endTime": 1778273108679,
+          "duration": 114
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/06/27134708/andrea-ow-1.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273108679,
+          "endTime": 1778273108794,
+          "duration": 115
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/10/27134531/one-martial-arts-logo.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273108799,
+          "endTime": 1778273108906,
+          "duration": 107
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/11/09212939/OMA-LOGO-White.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273108909,
+          "endTime": 1778273109008,
+          "duration": 99
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/07/01165425/google-play-sm.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273109009,
+          "endTime": 1778273109116,
+          "duration": 107
+        }
+      },
+      {
+        "url": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/07/01165424/app-store-sm.jpg",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273109122,
+          "endTime": 1778273109227,
+          "duration": 105
+        }
+      },
+      {
+        "url": "https://content.marketmuscles.com/images/mm-logo.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273109229,
+          "endTime": 1778273109315,
+          "duration": 86
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273109318,
+          "endTime": 1778273109411,
+          "duration": 93
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273109413,
+          "endTime": 1778273109511,
+          "duration": 98
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/plugins/wpforms-user-journey/assets/js/wpforms-user-journey.min.js?ver=1.2.0",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273109512,
+          "endTime": 1778273109614,
+          "duration": 102
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/plugins/pojo-accessibility/assets/js/app.min.js?ver=1.0.0",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273109615,
+          "endTime": 1778273109719,
+          "duration": 104
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.11.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273109721,
+          "endTime": 1778273109832,
+          "duration": 111
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-includes/js/thickbox/thickbox.js?ver=3.1-20121105",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273109832,
+          "endTime": 1778273109932,
+          "duration": 100
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-core-646e1bd2528bea8047fc4b54cd785853b310175b/js/mm-form.js?ver=202605080849",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273109932,
+          "endTime": 1778273112341,
+          "duration": 2409
+        }
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-VXYVR4ZGED",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273109936,
+          "endTime": 1778273110049,
+          "duration": 113
+        }
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=UA-59767386-1",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273110049,
+          "endTime": 1778273110149,
+          "duration": 100
+        }
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=UA-200809763-6",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273110154,
+          "endTime": 1778273110251,
+          "duration": 97
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-qr-code-90a68b34132164f16151ccf7bc7d6035bcb408f8/modules/js/front.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273110282,
+          "endTime": 1778273110457,
+          "duration": 175
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/script/script.js?ver=1",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273110457,
+          "endTime": 1778273110560,
+          "duration": 103
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/jquery.fitvids.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273110560,
+          "endTime": 1778273110659,
+          "duration": 99
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/js.cookie.min.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273110661,
+          "endTime": 1778273110749,
+          "duration": 88
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/aos.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273110751,
+          "endTime": 1778273110855,
+          "duration": 104
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/swiper.min.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273110856,
+          "endTime": 1778273110986,
+          "duration": 130
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/jquery.fancybox.min.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273110987,
+          "endTime": 1778273111080,
+          "duration": 93
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/masonry.min.js?ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273111082,
+          "endTime": 1778273111202,
+          "duration": 120
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273111203,
+          "endTime": 1778273111295,
+          "duration": 92
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-student-portal-5f8bf72ee5b53aa92fab58d8afd77b9653e3a0db/assets/build/mm-members.js?v=084449&ver=6.9.4",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273111297,
+          "endTime": 1778273111868,
+          "duration": 571
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273111298,
+          "endTime": 1778273111407,
+          "duration": 109
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273111408,
+          "endTime": 1778273111510,
+          "duration": 102
+        }
+      },
+      {
+        "url": "https://www.google.com/recaptcha/enterprise.js?render=6LfX_CAqAAAAAOjWa8Xax3f5C_ki9X_O_gFhZLFh",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273111511,
+          "endTime": 1778273111602,
+          "duration": 91
+        }
+      },
+      {
+        "url": "https://www.gstatic.com/recaptcha/releases/U5VsmTDhJM1iOJUyw4DEUTYv/recaptcha__en.js",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273111647,
+          "endTime": 1778273111743,
+          "duration": 96
+        }
+      },
+      {
+        "url": "https://connect.facebook.net/en_US/fbevents.js",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273111869,
+          "endTime": 1778273111992,
+          "duration": 123
+        }
+      },
+      {
+        "url": "https://www.google-analytics.com/analytics.js",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273111993,
+          "endTime": 1778273112123,
+          "duration": 130
+        }
+      },
+      {
+        "url": "https://www.googletagmanager.com/gtag/js?id=G-HKNFHE312V&cx=c&gtm=4e6562",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273112126,
+          "endTime": 1778273112225,
+          "duration": 99
+        }
+      },
+      {
+        "url": "https://onemartialarts.com/wp-json/wp-statistics/v2/hit",
+        "method": "POST",
+        "status": 200,
+        "type": "xhr",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273112342,
+          "endTime": 1778273113465,
+          "duration": 1123
+        }
+      },
+      {
+        "url": "https://www.google.com/recaptcha/enterprise/anchor?ar=1&k=6LfX_CAqAAAAAOjWa8Xax3f5C_ki9X_O_gFhZLFh&co=aHR0cHM6Ly9vbmVtYXJ0aWFsYXJ0cy5jb206NDQz&hl=en&v=U5VsmTDhJM1iOJUyw4DEUTYv&size=invisible&anchor-ms=20000&execute-ms=30000&cb=9bgi4t1oclq2",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778273112345,
+          "endTime": 1778273112726,
+          "duration": 381
+        }
+      },
+      {
+        "url": "https://crm.marketmuscles.com/api/form/settings",
+        "method": "GET",
+        "status": 0,
+        "type": "fetch",
+        "initiator": "failed: net::ERR_NAME_NOT_RESOLVED",
+        "timing": null
+      },
+      {
+        "url": "https://onemartialarts.com/wp-includes/js/thickbox/loadingAnimation.gif",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273112346,
+          "endTime": 1778273112444,
+          "duration": 98
+        }
+      },
+      {
+        "url": "https://connect.facebook.net/signals/config/3406224559651194?v=2.9.313&r=stable&domain=onemartialarts.com&hme=97937018cefade17726f0472876fc101316b2ce9008a35a6a5a7977d7436151a&ex_m=104%2C205%2C154%2C22%2C72%2C73%2C145%2C68%2C67%2C11%2C162%2C90%2C16%2C138%2C48%2C146%2C77%2C112%2C47%2C127%2C39%2C75%2C78%2C134%2C159%2C164%2C8%2C4%2C5%2C7%2C6%2C3%2C91%2C101%2C165%2C170%2C219%2C62%2C186%2C187%2C55%2C276%2C30%2C74%2C231%2C230%2C229%2C23%2C33%2C103%2C61%2C10%2C63%2C97%2C98%2C99%2C105%2C130%2C31%2C29%2C132%2C133%2C129%2C128%2C155%2C76%2C158%2C156%2C157%2C50%2C60%2C123%2C15%2C161%2C45%2C263%2C264%2C262%2C26%2C27%2C28%2C18%2C20%2C44%2C40%2C42%2C41%2C83%2C92%2C96%2C110%2C144%2C147%2C46%2C111%2C24%2C21%2C119%2C69%2C36%2C149%2C148%2C150%2C141%2C139%2C25%2C35%2C59%2C109%2C160%2C70%2C17%2C152%2C114%2C81%2C66%2C19%2C85%2C86%2C116%2C84%2C136%2C135%2C34%2C278%2C293%2C212%2C201%2C202%2C200%2C296%2C288%2C52%2C213%2C107%2C131%2C80%2C121%2C54%2C49%2C113%2C120%2C126%2C58%2C64%2C151%2C115%2C37%2C32%2C53%2C56%2C100%2C163%2C1%2C124%2C14%2C122%2C12%2C2%2C57%2C93%2C65%2C118%2C89%2C88%2C166%2C167%2C94%2C95%2C9%2C125%2C102%2C51%2C142%2C87%2C79%2C71%2C117%2C106%2C43%2C143%2C0%2C82%2C137%2C140%2C153%2C38%2C108%2C13%2C168",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273112528,
+          "endTime": 1778273112626,
+          "duration": 98
+        }
+      },
+      {
+        "url": "https://www.gstatic.com/recaptcha/releases/U5VsmTDhJM1iOJUyw4DEUTYv/styles__ltr.css",
+        "method": "GET",
+        "status": 200,
+        "type": "stylesheet",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273112727,
+          "endTime": 1778273112840,
+          "duration": 113
+        }
+      },
+      {
+        "url": "https://www.gstatic.com/recaptcha/releases/U5VsmTDhJM1iOJUyw4DEUTYv/recaptcha__en.js",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273112842,
+          "endTime": 1778273113063,
+          "duration": 221
+        }
+      },
+      {
+        "url": "https://www.facebook.com/tr/?id=3406224559651194&ev=PageView&dl=https%3A%2F%2Fonemartialarts.com%2F2026%2F01%2F01%2Fhappy-new-year-2%2F&rl=&if=false&ts=1778273092385&sw=1280&sh=720&v=2.9.313&r=stable&ec=0&o=4126&fbp=fb.1.1778271734968.214794377725958787&ler=empty&pmd[title]=Happy%20New%20Year%20%7C%20One%20Martial%20Arts&pmd[locale]=en&plt=4019.800000011921&it=1778273091968&coo=false&expv2[0]=pl1&expv2[1]=el2&expv2[2]=bc1&expv2[3]=ra2&expv2[4]=rp2&expv2[5]=ct3&expv2[6]=hf1&rqm=GET",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273112843,
+          "endTime": 1778273112965,
+          "duration": 122
+        }
+      },
+      {
+        "url": "https://www.google.com/recaptcha/enterprise/webworker.js?hl=en&v=U5VsmTDhJM1iOJUyw4DEUTYv",
+        "method": "GET",
+        "status": 200,
+        "type": "script",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273113064,
+          "endTime": 1778273113924,
+          "duration": 860
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiA8.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273113067,
+          "endTime": 1778273113141,
+          "duration": 74
+        }
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/roboto/v48/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bVmUiA8.ttf",
+        "method": "GET",
+        "status": 200,
+        "type": "font",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273113143,
+          "endTime": 1778273113245,
+          "duration": 102
+        }
+      },
+      {
+        "url": "https://www.gstatic.com/recaptcha/api2/logo_48.png",
+        "method": "GET",
+        "status": 200,
+        "type": "image",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273113245,
+          "endTime": 1778273113345,
+          "duration": 100
+        }
+      },
+      {
+        "url": "https://region1.google-analytics.com/g/collect?v=2&tid=G-VXYVR4ZGED&gtm=45je6562h1v9133285700za200zd9133285700&_p=1778273091702&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=AAAAAAQ&are=1&cid=1796274567.1778271733&frm=0&pscdl=noapi&rcb=0&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&_s=1&tag_exp=0~115938466~115938468~118012007~118463262&sid=1778271733&sct=1&seg=1&dl=https%3A%2F%2Fonemartialarts.com%2F2026%2F01%2F01%2Fhappy-new-year-2%2F&dt=Happy%20New%20Year%20%7C%20One%20Martial%20Arts&en=page_view&_ee=1&tfd=9806",
+        "method": "POST",
+        "status": 204,
+        "type": "fetch",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273113466,
+          "endTime": 1778273113567,
+          "duration": 101
+        }
+      },
+      {
+        "url": "https://region1.analytics.google.com/g/collect?v=2&tid=G-HKNFHE312V&gtm=45je6562v9136884156za20g&_p=1778273091702&gcd=13l3l3l2l1l1&npa=1&dma_cps=a&dma=1&_eu=EAAIAGQC&are=1&cid=1796274567.1778271733&frm=0&ir=1&pscdl=noapi&rcb=3&sr=1280x720&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B99.0.0.0%7CHeadlessChrome%3B145.0.7632.6%7CChromium%3B145.0.7632.6&uam=&uamb=0&uap=Windows&uapv=&uaw=0&ul=en-us&gaf=2&_s=1&tag_exp=0~115938466~115938468~118463262&sid=1778271735&sct=1&seg=1&dl=https%3A%2F%2Fonemartialarts.com%2F2026%2F01%2F01%2Fhappy-new-year-2%2F&dt=Happy%20New%20Year%20%7C%20One%20Martial%20Arts&en=page_view&tfd=10271",
+        "method": "POST",
+        "status": 204,
+        "type": "fetch",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273113650,
+          "endTime": 1778273113747,
+          "duration": 97
+        }
+      },
+      {
+        "url": "https://www.gstatic.com/recaptcha/releases/U5VsmTDhJM1iOJUyw4DEUTYv/recaptcha__en.js",
+        "method": "GET",
+        "status": 200,
+        "type": "other",
+        "initiator": "other",
+        "timing": {
+          "startTime": 1778273113925,
+          "endTime": 1778273114046,
+          "duration": 121
+        }
+      }
+    ],
+    "third_party_domains": [
+      "onemartialarts.com",
+      "region1.google-analytics.com",
+      "region1.analytics.google.com",
+      "fonts.googleapis.com",
+      "fonts.gstatic.com",
+      "marketmusclescdn.nyc3.digitaloceanspaces.com",
+      "content.marketmuscles.com",
+      "www.googletagmanager.com",
+      "www.google.com",
+      "www.gstatic.com",
+      "connect.facebook.net",
+      "www.google-analytics.com",
+      "crm.marketmuscles.com",
+      "www.facebook.com"
+    ],
+    "aggregates": {
+      "total_requests": 153,
+      "by_type": {
+        "document": 3,
+        "fetch": 5,
+        "stylesheet": 11,
+        "font": 11,
+        "image": 91,
+        "script": 30,
+        "xhr": 1,
+        "other": 1
+      },
+      "failed": 3,
+      "avg_response_time": 192.51633986928104
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 1775,
+    "max_depth": 15,
+    "script_counts": {
+      "inline": 16,
+      "external": 27,
+      "async": 9,
+      "defer": 0,
+      "blocking": 18
+    },
+    "blocking_resources": [
+      "https://www.google.com/recaptcha/enterprise.js?render=6LfX_CAqAAAAAOjWa8Xax3f5C_ki9X_O_gFhZLFh",
+      "https://onemartialarts.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+      "https://onemartialarts.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+      "https://onemartialarts.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-student-portal-5f8bf72ee5b53aa92fab58d8afd77b9653e3a0db/assets/build/mm-members.js?v=084449&ver=6.9.4",
+      "https://onemartialarts.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+      "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/masonry.min.js?ver=6.9.4",
+      "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/jquery.fancybox.min.js?ver=6.9.4",
+      "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/swiper.min.js?ver=6.9.4",
+      "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/aos.js?ver=6.9.4",
+      "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/js.cookie.min.js?ver=6.9.4",
+      "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/plugins/jquery.fitvids.js?ver=6.9.4",
+      "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/js/script/script.js?ver=1",
+      "https://onemartialarts.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-qr-code-90a68b34132164f16151ccf7bc7d6035bcb408f8/modules/js/front.js?ver=6.9.4",
+      "https://onemartialarts.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-core-646e1bd2528bea8047fc4b54cd785853b310175b/js/mm-form.js?ver=202605080849",
+      "https://onemartialarts.com/wp-includes/js/thickbox/thickbox.js?ver=3.1-20121105",
+      "https://onemartialarts.com/wp-content/plugins/wp-statistics/assets/js/tracker.js?ver=14.11.4",
+      "https://onemartialarts.com/wp-content/plugins/pojo-accessibility/assets/js/app.min.js?ver=1.0.0",
+      "https://onemartialarts.com/wp-content/plugins/wpforms-user-journey/assets/js/wpforms-user-journey.min.js?ver=1.2.0",
+      "https://onemartialarts.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-core-646e1bd2528bea8047fc4b54cd785853b310175b//css/mm-form.css?ver=6.9.4",
+      "https://onemartialarts.com/wp-includes/css/dashicons.min.css?ver=6.9.4",
+      "https://onemartialarts.com/wp-includes/js/thickbox/thickbox.css?ver=6.9.4",
+      "https://fonts.googleapis.com/css2?family=Spartan%3Awght%40300%3B400%3B500%3B700&display=swap&ver=6.9.4",
+      "https://fonts.googleapis.com/css2?family=Nunito+Sans%3Aital%2Cwght%400%2C300%3B0%2C400%3B0%2C700%3B1%2C600%3B1%2C700&display=swap&ver=6.9.4",
+      "https://onemartialarts.com/wp-content/plugins/pojo-accessibility/assets/css/style.min.css?ver=1.0.0",
+      "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/build/style.min.css?ver=6.9.4",
+      "https://onemartialarts.com/wp-content/themes/market-muscles-llc-wp-mm-theme-aaa303cda0dcb3e6de34b6d654f5588aa8b841be/assets/build/mm-quiz.min.css?ver=6.9.4",
+      "https://onemartialarts.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-qr-code-90a68b34132164f16151ccf7bc7d6035bcb408f8/modules/inc/assets/css/tw-bs4.css?ver=6.9.4",
+      "https://onemartialarts.com/wp-content/plugins/market-muscles-llc-wp-mm-admin-qr-code-90a68b34132164f16151ccf7bc7d6035bcb408f8/modules/css/front.css?ver=6.9.4"
+    ]
+  },
+  "content": {
+    "visible_text": "Skip to content Open toolbar Accessibility Tools Accessibility Tools Increase Text Increase Text Decrease Text Decrease Text Grayscale Grayscale High Contrast High Contrast Negative Contrast Negative Contrast Light Background Light Background Links Underline Links Underline Readable Font Readable Font Reset Reset Home About Us Programs Reviews Blog SELECT A LOCATION Members Select location One Martial Arts San Francisco & Millbrae Martial Arts & Fitness for All Ages! SCHEDULE & PRICING Happy New Year January 1, 2026 Happy New Year. What does that really mean to most people? Well, I’d like to humbly share my beliefs. Let’s start with “Happy.”  For me, happiness starts with my faith and love for God. He is my foundation and the place I live and breathe from. I thank God for my physical, mental, and emotional health. I praise him for the blessing of opportunity, the ability to fulfill my purpose, and the abundance that is cultivated as a result. As humans, we all find an attraction to “New.” I like the smell of a new car, the feeling of visiting a new country, and the hope of a new day.  When things are new, there is a childlike wonderment and the unlimited potential of what could be. Newness brings curiosity and anticipation that everything is possible. New is the yin that amplifies the yang of the well-seasoned things we love, like our home and the familiar sounds our family fills it with. It gives me a deeper value for all the years I have been gifted to live my best life. I once wrote to my wife in a song, “I can never be someone new, but I will always be the one for you.” I think this best paints the picture of what I am trying to share. When I think of “Year,” so many things race across the landscape of my mind.  As the year comes to an end, there is a sense of finality. We can never live the past year again. We can feebly grasp onto its memory, like a blind man in the dark searching for his way out. The end of another year is also the somber reality that I have more years behind me than I do in front of me. The happy yin to that yang is that I am grateful to have lived another year to its fullest and look forward to one more, to be a better version of myself through service. So the year as a whole is a time of gratitude for the lessons and knowledge learned. A learning we take into the new year to create opportunity and even more memories. Happy equals purpose. New equals hope. Year equals grateful experiences. Purpose, hope, and gratitude. That sounds like the lattes I make by hand for my wife and me every morning. A practice I have shared is that every night at midnight, I say to myself, “Happy New Year!” It reminds me to be grateful for another day and all the blessings and challenges that came with it. It also helps me to wake up to each new one with that purpose, hope, and gratitude. As I reflect on these blessings, my hope for the New Year is to deepen my faith, strengthen my relationships, and continue serving those around me with purpose. May this year be one of health, love, gratitude, growth, and meaningful connections for us all. A community dedicated to serving you in every moment to Live Your Best Life. Download Our App Millbrae, CA 979 Broadway, Suite #116, Millbrae, CA 94030 650-513-0533 millbrae@onemartialarts.com San Francisco, CA 850 Taraval St, San Francisco, CA 94116 415-731-9988 sf@onemartialarts.com © One Martial Arts | Privacy Policy | Terms and Conditions Martial Arts & Dance Studio Websites by",
+    "headings": [
+      {
+        "level": "h1",
+        "text": "Happy New Year"
+      },
+      {
+        "level": "h6",
+        "text": "Download Our App"
+      }
+    ],
+    "ctas": [
+      {
+        "text": "Open toolbar\n\t\t\t\t\t\n\t\t\t\t\t\tAccessibility Tools",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Increase TextIncrease Text",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Decrease TextDecrease Text",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "GrayscaleGrayscale",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "High ContrastHigh Contrast",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Negative ContrastNegative Contrast",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Light BackgroundLight Background",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Links UnderlineLinks Underline",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Readable FontReadable Font",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "Reset\n\t\t\t\t\t\t\t\tReset",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "SCHEDULE & PRICING",
+        "type": "button",
+        "href": null
+      },
+      {
+        "text": "SEE CLASS SCHEDULE & PRICING NOW",
+        "type": "button",
+        "href": null
+      }
+    ],
+    "inferred_intent": {
+      "primary": "programs",
+      "secondary": [
+        "contact",
+        "home",
+        "schedule"
+      ]
+    },
+    "hierarchy_summary": "h1: Happy New Year\n          h6: Download Our App"
+  },
+  "images": [
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2026/02/18180804/NIKKI.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Nikki M. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/12/15054758/Imen-Kammoun.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Imen Mammoun via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/10/26192656/unnamed.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "David Deng via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/10/26052639/Dalia.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Dalia Vitkauskaite via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/10/26052201/Adrtiana.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Adriana Perez M. via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/06/11191445/unnamed.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Lisa Huey Nguyen via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/16000605/testimonial-yelp-blank.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Rachelle L. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/05/06184448/unnamed-2.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Mike Harness via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/05/06180312/ls.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Cuazzy N via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/05/06180054/120s.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "tL. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/05/03222545/unnamed-1.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Vivien Loke via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/05/03221538/unnamed.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Chris Miller via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/04/28223907/Ada-Wong.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Ada Wong via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/03/24071824/john.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "John Malkin via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Thurston D. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/03/19040330/Tiffany-Yu.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Tiffany Yu via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/02/27082119/Will-P.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Will Palmeri via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/16000912/testimonial-vivian-w.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Vivian W. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/16000723/testimonial-yelp-blank-blue.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "James H. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15234032/testimonial-b.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Britta Narum via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15234006/testimonial-h.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Heather Madden via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15233819/testimonial-s.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Sarah Smith via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15233650/testimonial-lisa-marie-gerard.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Lisa Marie Gerard via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15233542/testimonial-r.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Raz Kennedy via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15233427/testimonial-a2.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Albert Chow via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15233311/testimonial-a.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Anthony Costa via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2025/01/15233155/testimonial-g.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Geisce L. via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01211832/unnamed-3.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Chris Basey via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01210629/unnamed-2.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Vlad Mysla via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01210338/unnamed-2.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Adrian Gomez via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01203716/unnamed-1.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Geraldine Delaney via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01203416/oma-testimonials-om.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Olga Marushka via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01203008/unnamed-1.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Will Palmeri via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01202722/unnamed.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Matthew Holzer via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01202510/unnamed.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Amaury V via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/11/01202407/oma-testimonials-anw.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Anna Nicholas Wong via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/10/16002127/testimonial-sofia-s.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Sofia Salloum   recommends One Martial Arts via Facebook ·",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/09/04190150/unnamed-5.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Barbara Chapman via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/09/04185909/unnamed-4.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Karen Situ via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/09/04185520/unnamed-3.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Margarita Hernandez Valle via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/09/04184856/unnamed-2.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Andi Trindle Mersch via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/onemartialarts.com/2024/04/21160649/Copy-of-Copy-of-COTTON-CANDY-FLYER-1.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Julia Lu via Google",
+      "inferred_purpose": "hero"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2024/03/26040045/asi.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Asi Afuhaamango via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2024/03/26035753/karenkeith.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Karen Keith via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2024/03/26035131/ls.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Anita L. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2024/02/19034206/Untitled.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Chef Matthew Dolan   recommends One Martial Arts via Facebook ·",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2024/02/19033714/343990366_652382343393946_2294843773897908271_n.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Frances Flores Winn   recommends One Martial Arts via Facebook ·",
+      "inferred_purpose": "hero"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21030636/testimonial-maria-k.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Maria K. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21030312/testimonial-amauri-c.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Amauri C. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21030154/testimonial-kela-w.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Kela W. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21030037/testimonial-cliff-d.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Cliff D. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21025820/testimonial-julie-w.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Julie W. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21025440/testimonial-belinda-p.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Belinda P. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21025325/testimonial-stefanie-p.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Stefanie P. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21025149/testimonial-sharon-b.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Sharon B. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21025009/testimonial-fionna-r.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Fionna R. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21024849/testimonial-c-g.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "C G. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/06/21024725/testimonial-amy-j.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Amy J. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/03/13154604/Colorful-Rainbow-Drawer-Cart-Labels-4-%C3%97-6-in-4-%C3%97-4-in-2.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Camila Oliveira via Google",
+      "inferred_purpose": "hero"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/03/13155003/Colorful-Rainbow-Drawer-Cart-Labels-4-%C3%97-6-in-4-%C3%97-4-in-3-1.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Vijay Patel via Google",
+      "inferred_purpose": "hero"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/03/27134315/Colorful-Rainbow-Drawer-Cart-Labels-4-%C3%97-6-in-4-%C3%97-4-in-4-e1678693603748-1.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Komal Bawa via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/02/24002302/Christina-Jee.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Christina Jee via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/02/24001934/Andi-Trindle-Mersch.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Andi Trindle Mersch via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/02/23232823/Kalt-Swartzkopf.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Kalt Swartzkopf via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/08/01201608/Christy-Dant.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Christy Dant via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19042829/Linda-Cheu.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Linda Cheu via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19042618/Hagit-Glickman.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Hagit Glickman via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19042243/Michelle-Kletter.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Michelle Kletter via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19041732/Dana-Jonas.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Dana Jonas via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19041141/review-meg-sm.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Meg Dvorak via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19040143/Catherine-Truong.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Catherine Truong via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19040302/Laurie-Cerefice.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Laurie Cerefice via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19040412/Meme-Cho.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Meme Cho via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19034751/285552633_10158794808886381_2141268789952709566_n.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Alex Sinphanich via Google",
+      "inferred_purpose": "hero"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/08232621/58679357_10161492921290532_4367610684922396672_n.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Hannah Yost via Google",
+      "inferred_purpose": "hero"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/08232126/ls.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Aileen F. via Yelp",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19040553/Jeff-Yasuda.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Jeff Yasuda via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2022/07/19040753/Jim-Brennan.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Jim Brennan via Google",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/06/28181449/Sonia-Hishmeh-Hardtke.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Sonia Hishmeh-Hardtke   recommends One Martial Arts via Facebook ·",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/06/28181351/Eliseo-Carreto.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Eliseo Carreto   recommends One Martial Arts via Facebook ·",
+      "inferred_purpose": "hero"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/06/28173006/Michelle-Maltby-Ng.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Michelle Maltby-Ng   recommends One Martial Arts via Facebook ·",
+      "inferred_purpose": "hero"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/06/08202130/123506090_10218532632251201_1390092007859550320_n.jpeg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Rose Ribeiro   recommends One Martial Arts via Facebook ·",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/06/08201951/32640610_10155560261646662_3014326550775463936_n.jpeg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Michelle Luna   recommends One Martial Arts via Facebook ·",
+      "inferred_purpose": "hero"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/06/27134708/andrea-ow-1.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "Andrea Ow   recommends One Martial Arts via Facebook ·",
+      "inferred_purpose": "testimonial_photo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/10/27134531/one-martial-arts-logo.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "One Martial Arts",
+      "surrounding_text": "One Martial Arts",
+      "inferred_purpose": "general"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2023/11/09212939/OMA-LOGO-White.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "One Martial Arts",
+      "surrounding_text": "One Martial Arts",
+      "inferred_purpose": "logo"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/07/01165425/google-play-sm.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "",
+      "inferred_purpose": "general"
+    },
+    {
+      "src": "https://marketmusclescdn.nyc3.digitaloceanspaces.com/wp-content/uploads/sites/197/2021/07/01165424/app-store-sm.jpg",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "",
+      "surrounding_text": "",
+      "inferred_purpose": "general"
+    },
+    {
+      "src": "https://content.marketmuscles.com/images/mm-logo.png",
+      "page_url": "https://onemartialarts.com/2026/01/01/happy-new-year-2/",
+      "alt": "Market Muscles",
+      "surrounding_text": "Market Muscles",
+      "inferred_purpose": "general"
+    }
+  ],
+  "third_party": {
+    "analytics": [
+      "Google Analytics",
+      "Google Analytics 4",
+      "Google Tag Manager",
+      "Meta Pixel"
+    ],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}

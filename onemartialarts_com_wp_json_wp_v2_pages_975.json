@@ -1,0 +1,74 @@
+{
+  "page": {
+    "url": "https://onemartialarts.com/wp-json/wp/v2/pages/975",
+    "title": "",
+    "meta_description": "",
+    "canonical": "",
+    "crawl_timestamp": "2026-05-08T20:31:50.927Z",
+    "redirect_chain": [],
+    "status_code": 200,
+    "content_type": "application/json"
+  },
+  "frameworks": {
+    "detected": [],
+    "versions": {}
+  },
+  "network": {
+    "requests": [
+      {
+        "url": "https://onemartialarts.com/wp-json/wp/v2/pages/975",
+        "method": "GET",
+        "status": 200,
+        "type": "document",
+        "initiator": "navigation",
+        "timing": {
+          "startTime": 1778272310959,
+          "endTime": 1778272314165,
+          "duration": 3206
+        }
+      }
+    ],
+    "third_party_domains": [
+      "onemartialarts.com"
+    ],
+    "aggregates": {
+      "total_requests": 1,
+      "by_type": {
+        "document": 1
+      },
+      "failed": 0,
+      "avg_response_time": 3206
+    }
+  },
+  "dom_metrics": {
+    "total_nodes": 7,
+    "max_depth": 3,
+    "script_counts": {
+      "inline": 0,
+      "external": 0,
+      "async": 0,
+      "defer": 0,
+      "blocking": 0
+    },
+    "blocking_resources": []
+  },
+  "content": {
+    "visible_text": "{\"id\":975,\"date\":\"2021-06-08T19:44:49\",\"date_gmt\":\"2021-06-08T19:44:49\",\"guid\":{\"rendered\":\"https:\\/\\/onemartialarts.com\\/?page_id=975\"},\"modified\":\"2024-10-24T00:12:13\",\"modified_gmt\":\"2024-10-24T00:12:13\",\"slug\":\"our-art\",\"status\":\"publish\",\"type\":\"page\",\"link\":\"https:\\/\\/onemartialarts.com\\/about-us\\/our-art\\/\",\"title\":{\"rendered\":\"Our Art\"},\"content\":{\"rendered\":\"<div id=\\\"block_74f3dbb699d249dcd29a5d8647c3da92\\\" class=\\\"module block_74f3dbb699d249dcd29a5d8647c3da92 content-centered all dark-font normal-font  p-t-large p-b-large -font -font \\\" style=\\\"background:;\\\">\\n    <style>\\n        .block_74f3dbb699d249dcd29a5d8647c3da92 .banner-bg-gradient {\\n            background: linear-gradient(180deg,  0%,  100%);\\n            position: absolute;\\n            top: 0px;\\n            right: 0px;\\n            bottom: 0px;\\n            left: 0px;\\n        }\\n    <\\/style>\\n    <div class=\\\"banner-bg-gradient\\\"><\\/div>\\n    <div class=\\\"container\\\">    \\n        <div class=\\\"content-centered-container font-left\\\" data-aos=\\\"fade-down\\\">\\n            <div class=\\\"content-sub-header\\\"><\\/div>\\n            <h2>What is Kenpo Karate?<\\/h2>\\n            <p><span class=\\\"p-resp\\\"><strong>Kenpo Karate<\\/strong>\\u00a0is a progressive martial art, rooted deeply in its original Chinese ancestral teachings but ever evolving. Like water, it constantly changes as it is passed down from one practitioner to the next. Each practitioner, remains true to the roots but incorporates his\\/her vision of Kenpo as an evolving art. It is a system based on knowledge, foundation, speed, power and accuracy. Kenpo Karate teaches self-defense and self-control through three primary methods:<\\/span><\\/p>\\n<ul>\\n<li class=\\\"p-resp\\\"><strong>basics<\\/strong>\\u00a0(martial arts exercises and conditioning)<\\/li>\\n<li class=\\\"p-resp\\\"><strong>katas<\\/strong>\\u00a0(also known as dances, sets or forms)<\\/li>\\n<li class=\\\"p-resp\\\"><strong>sparring<\\/strong>\\u00a0(also known as kumite or freestyle)<\\/li>\\n<\\/ul>\\n<p><span class=\\\"p-resp\\\">Basics focus on various striking, blocking and kicking exercises that build foundation, proper form and technique. Katas teach focus, concentration, mental discipline and practical self-defense against single and multiple attackers with weapons and empty handed. \\u00a0Sparring builds reflex, timing and spontaneous reaction without knowing your opponent\\u2019s attack. Above all,\\u00a0<strong>Kenpo Karate<\\/strong>\\u00a0teaches the practitioner to be the best person they can be through\\u00a0<em>self-discipline<\\/em>,\\u00a0<em>self-confidence<\\/em>\\u00a0and\\u00a0<em>self-respect<\\/em>.<\\/span><\\/p>\\n<p><span class=\\\"p-resp\\\">Kenpo Karate strives to maintain a balance between its \\u201cmartial\\u201d aspect and its \\u201cart\\u201d aspect. The \\u201cmartial\\u201d aspect is expressed by a fast, powerful, effective and practical method of self-defense. The \\u201cart\\u201d aspect is expressed by its commitment to both tradition through presentation of form and the pursuit of excellence through self-expression, artistic creativity, and humility.<\\/span><\\/p>\\n<p><span class=\\\"p-resp\\\"><strong>Kenpo<\\/strong>: (definition) \\u2013 \\u201c<em>Law of the Fist<\\/em>\\u201d or \\u201c<em>Fist Law<\\/em>\\u201d.<br \\/>\\n<strong>Karate<\\/strong>: (original definition) \\u2013 \\u201c<em>China Hands<\\/em>\\u201d or \\u201c<em>Hands of China<\\/em>\\u201d. This was later changed to the Japanese character, meaning \\u201c<em>Empty Hand<\\/em>\\u201d.<\\/span><\\/p>\\n                    <\\/div>\\n    <\\/div>\\n<\\/div>\\n\\n<div id=\\\"block_44e6f52c2dba9ac01f600e08ab3232fd\\\" class=\\\"module block_44e6f52c2dba9ac01f600e08ab3232fd content-logo-bar all light-font capitalize-font normal-font  p-t-small p-b-small \\\" style=\\\"background:#0a0a0a;\\\">\\n    <div class=\\\"container\\\">\\n                    <div class=\\\"module-header\\\">\\n                <div data-aos=\\\"fade-down\\\">\\n                    <div class=\\\"content-sub-header\\\">OUR COMMUNITY RECOGNITIONS<\\/div>\\n                    <h2><\\/h2>\\n                                    <\\/div>\\n            <\\/div>\\n                <div class=\\\"all-logos one-logos\\\">\\n                                            \\n                <div class=\\\"indiv-logo small-logo\\\">\\n                                            <img decoding=\\\"async\\\" src=\\\"https:\\/\\/marketmusclescdn.nyc3.digitaloceanspaces.com\\/wp-content\\/uploads\\/onemartialarts.com\\/2024\\/10\\/23235954\\/awards-mobilev5.png\\\" alt=\\\"\\\" \\/>\\n                                    <\\/div>\\n                    <\\/div>\\n    <\\/div>\\n<\\/div>\",\"protected\":false},\"excerpt\":{\"rendered\":\"\",\"protected\":false},\"author\":1,\"featured_media\":0,\"parent\":509,\"menu_order\":48,\"comment_status\":\"closed\",\"ping_status\":\"closed\",\"template\":\"\",\"meta\":{\"_acf_changed\":false,\"footnotes\":\"\"},\"wf_page_folders\":[],\"class_list\":[\"post-975\",\"page\",\"type-page\",\"status-publish\",\"hentry\"],\"acf\":{\"hide_banner\":true,\"topper_title\":\"\",\"topper_description\":\"\",\"marketing_codes\":\"\"},\"_links\":{\"self\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/975\",\"targetHints\":{\"allow\":[\"GET\"]}}],\"collection\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\"}],\"about\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/types\\/page\"}],\"author\":[{\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/users\\/1\"}],\"replies\":[{\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/comments?post=975\"}],\"version-history\":[{\"count\":3,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/975\\/revisions\"}],\"predecessor-version\":[{\"id\":3709,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/975\\/revisions\\/3709\"}],\"up\":[{\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/pages\\/509\"}],\"wp:attachment\":[{\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/media?parent=975\"}],\"wp:term\":[{\"taxonomy\":\"wf_page_folders\",\"embeddable\":true,\"href\":\"https:\\/\\/onemartialarts.com\\/wp-json\\/wp\\/v2\\/wf_page_folders?post=975\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}}",
+    "headings": [],
+    "ctas": [],
+    "inferred_intent": {
+      "primary": "programs",
+      "secondary": []
+    },
+    "hierarchy_summary": "No headings found"
+  },
+  "images": [],
+  "third_party": {
+    "analytics": [],
+    "booking": [],
+    "payment": [],
+    "chat": [],
+    "social": [],
+    "other": []
+  }
+}

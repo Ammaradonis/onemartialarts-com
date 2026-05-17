@@ -1,0 +1,13 @@
+{
+  "name": "onemartialarts-com-static",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static recreation of One Martial Arts pages from local crawl JSON files.",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "node scripts/dev.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
